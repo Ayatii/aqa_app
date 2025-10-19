@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "996619815577",
+    "project_id": "aqa-app-74b2a",
+    "storage_bucket": "aqa-app-74b2a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:996619815577:android:4eab2132f70566a7a0c608",
+        "android_client_info": {
+          "package_name": "com.example.aqa_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBEqOmMSzsMIbBDL8t1mFymlHBbwX0ZFP4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
